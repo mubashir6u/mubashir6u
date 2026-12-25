@@ -1,4 +1,4 @@
-<img align="center" alt="Coding" width="100%" src="https://raw.githubusercontent.com/mubashir6u/mubashir6u/main/engr.%20Mubashir%20Hussain%20(1).png">
+<img align="center" alt="Mubashir Hussain - Data Scientist | Machine Learning Enthusiast" width="100%" src="Mubashir_Hussain__AI_Data_Science_Banner.png">
 
 <h1 align="center">Hi 👋, I'm Engr. Mubashir Hussain</h1>
 <h3 align="center">👨‍💻 Data Scientist | Machine Learning Engineer</h3>
