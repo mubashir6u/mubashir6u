@@ -64,15 +64,28 @@
 
 ### 🚀 Featured Repositories
 
-<p align="center">
-  <a href="https://github.com/mubashir6u/C-Plus-Plus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=C-Plus-Plus&theme=tokyonight&hide_border=true" alt="C++ Programming repository" /></a>
-  <a href="https://github.com/mubashir6u/Object-Oriented-Programming-in-C-Plus-Plus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=Object-Oriented-Programming-in-C-Plus-Plus&theme=tokyonight&hide_border=true" alt="OOP in C++ repository" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mubashir6u/scrapedesk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=scrapedesk&theme=tokyonight&hide_border=true" alt="ScrapeDesk repository" /></a>
-  <a href="https://github.com/mubashir6u/hueText"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=hueText&theme=tokyonight&hide_border=true" alt="hueText repository" /></a>
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <h4>💻 <a href="https://github.com/mubashir6u/C-Plus-Plus">C++ Programming</a></h4>
+      <p>275 compile-tested programs across 7 chapters — basics, conditionals, loops, arrays, structures, functions and pointers.</p>
+    </td>
+    <td width="50%">
+      <h4>🧩 <a href="https://github.com/mubashir6u/Object-Oriented-Programming-in-C-Plus-Plus">Object-Oriented Programming in C++</a></h4>
+      <p>250 compile-tested programs across 6 chapters — classes, inheritance, polymorphism, templates, STL and mini projects.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🧪 <a href="https://github.com/mubashir6u/AI-Lab-Assistant">AI Lab Assistant</a></h4>
+      <p>Local Windows desktop app that automates university laboratory assignments across 21 labs — real execution, validation, genuine screenshots, Word + PDF reports.</p>
+    </td>
+    <td width="50%">
+      <h4>🖼️ <a href="https://github.com/mubashir6u/Image-to-Word-PDF-Converter">Image to Word &amp; PDF Converter</a></h4>
+      <p>Convert images, handwritten notes and scanned documents into editable Word (DOCX) and searchable PDF — fully offline, no API key.</p>
+    </td>
+  </tr>
+</table>
 
 > 💻 **525 compile-tested C++ & OOP programs** across 13 chapters — built chapter by chapter for students.
 
@@ -97,20 +110,11 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mubashir6u&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashir6u&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mubashir6u&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubashir6u&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mubashir6u&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
 </p>
 
 ---
