@@ -1,39 +1,128 @@
-<img align="center" alt="Mubashir Hussain - Data Scientist | Machine Learning Enthusiast" width="100%" src="Mubashir_Hussain__AI_Data_Science_Banner.png">
+<img align="center" alt="Mubashir Hussain - Machine Learning and AI Researcher" width="100%" src="Mubashir_Hussain__AI_Data_Science_Banner.png">
 
-<h1 align="center">Hi 👋, I'm Engr. Mubashir Hussain</h1>
-<h3 align="center">👨‍💻 Data Scientist | Machine Learning Engineer</h3>
+<h1 align="center">Hi 👋, I'm Mubashir Hussain</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mubashir6u&label=Profile%20views&color=0e75b6&style=flat" alt="mubashir6u" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mubashir6u" alt="mubashir6u" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-<img align="right" alt="Coding" width="50%" src="https://raw.githubusercontent.com/mubashir6u/mubashir6u/main/4567a837b545d22b9dcde81ccd98b70e.gif">
-
-- 🔭 I’m currently working on **Islam360 Python module**
-
-- 🌱 I’m currently learning **Power BI, Tensor Flow**
-
-- 💬 Ask me about **Data Science | Machine Learning**
-
-- 📫 How to reach me **mubashir6u@gmail.com**
-
-- ⚡ Fun fact **I can predict the future, but only when it comes to data trends! 😄**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/engr-mubashir-hussain-474071188" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="engr-mubashir-hussain-474071188" height="30" width="40" /></a>
-<a href="https://kaggle.com/ourfuture" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ourfuture" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/channel/ucpy7qvfyj2ollrh201u9tia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/ucpy7qvfyj2ollrh201u9tia" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/mubashir6u">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=1F6FEB&center=true&vCenter=true&width=760&lines=Machine+Learning+and+AI+Researcher;Lecturer+%40+Foundation+University+Islamabad;Kaggle+Dataset+Grandmaster;Python+Package+Author+on+PyPI;Building+AI+for+Education+%26+Research" alt="Typing animation" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mubashir6u&label=Profile%20views&color=1f6feb&style=flat" alt="Profile views" />
+  <a href="https://github.com/mubashir6u?tab=followers"><img src="https://img.shields.io/github/followers/mubashir6u?label=Followers&style=social" alt="GitHub followers" /></a>
+  <a href="https://pypi.org/user/mubashir6u/"><img src="https://img.shields.io/badge/PyPI-mubashir6u-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI profile" /></a>
+  <a href="https://www.linkedin.com/in/engr-mubashir-hussain/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mubashir6u&show_icons=true&locale=en&layout=compact" alt="mubashir6u" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mubashir6u&show_icons=true&locale=en" alt="mubashir6u" /></p>
+### 👨‍🏫 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mubashir6u&" alt="mubashir6u" /></p>
+- 🎓 **Lecturer** at Foundation University Islamabad
+- 🤖 Researching **Machine Learning, Deep Learning, Data Science & Artificial Intelligence**
+- 🛡️ Interested in **AI security, anomaly detection and Data-Centric AI**
+- 🏆 **Kaggle Dataset Grandmaster**
+- 📦 Author of open-source **Python packages on PyPI**
+- 📺 Creator of **Positive Solutions** — programming & technology in Roman Urdu
+- 🌱 Always learning, building and teaching
 
+---
+
+### 📦 My Python Packages on PyPI
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>📖 Qurango</h3>
+      <p>Python library for <b>Quran translations &amp; Hadith books</b> with multi-language support, fast structured search, JSON output and Pandas DataFrame integration.</p>
+      <code>pip install qurango</code><br/><br/>
+      <a href="https://pypi.org/project/Qurango/"><img src="https://img.shields.io/pypi/v/qurango?label=PyPI&color=3775A9&logo=pypi&logoColor=white" alt="Qurango on PyPI" /></a>
+      <a href="https://pypi.org/project/Qurango/"><img src="https://img.shields.io/pypi/dm/qurango?label=downloads&color=brightgreen" alt="Qurango downloads" /></a><br/>
+      <a href="https://github.com/mubashir6u/Qurango"><img src="https://img.shields.io/badge/GitHub-Qurango-181717?logo=github&logoColor=white" alt="Qurango GitHub" /></a>
+    </td>
+    <td width="33%" align="center">
+      <h3>🕸️ ScrapeDesk</h3>
+      <p>A friendly <b>desktop web scraper</b> — paste a link, pick images, tables, links, text or emails, and export to Excel, CSV, JSON or SQLite. No code needed.</p>
+      <code>pip install scrapedesk</code><br/><br/>
+      <a href="https://pypi.org/project/scrapedesk/"><img src="https://img.shields.io/pypi/v/scrapedesk?label=PyPI&color=3775A9&logo=pypi&logoColor=white" alt="ScrapeDesk on PyPI" /></a>
+      <a href="https://pypi.org/project/scrapedesk/"><img src="https://img.shields.io/pypi/dm/scrapedesk?label=downloads&color=brightgreen" alt="ScrapeDesk downloads" /></a><br/>
+      <a href="https://github.com/mubashir6u/scrapedesk"><img src="https://img.shields.io/badge/GitHub-ScrapeDesk-181717?logo=github&logoColor=white" alt="ScrapeDesk GitHub" /></a>
+    </td>
+    <td width="33%" align="center">
+      <h3>🎨 hueText</h3>
+      <p>An easy-to-use Python library to make <b>terminal output colorful</b>, clearer and easier to read and understand.</p>
+      <code>pip install hueText</code><br/><br/>
+      <a href="https://pypi.org/project/hueText/"><img src="https://img.shields.io/pypi/v/huetext?label=PyPI&color=3775A9&logo=pypi&logoColor=white" alt="hueText on PyPI" /></a>
+      <a href="https://pypi.org/project/hueText/"><img src="https://img.shields.io/pypi/dm/huetext?label=downloads&color=brightgreen" alt="hueText downloads" /></a><br/>
+      <a href="https://github.com/mubashir6u/hueText"><img src="https://img.shields.io/badge/GitHub-hueText-181717?logo=github&logoColor=white" alt="hueText GitHub" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Featured Repositories
+
+<p align="center">
+  <a href="https://github.com/mubashir6u/C-Plus-Plus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=C-Plus-Plus&theme=tokyonight&hide_border=true" alt="C++ Programming repository" /></a>
+  <a href="https://github.com/mubashir6u/Object-Oriented-Programming-in-C-Plus-Plus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=Object-Oriented-Programming-in-C-Plus-Plus&theme=tokyonight&hide_border=true" alt="OOP in C++ repository" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mubashir6u/scrapedesk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=scrapedesk&theme=tokyonight&hide_border=true" alt="ScrapeDesk repository" /></a>
+  <a href="https://github.com/mubashir6u/hueText"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mubashir6u&repo=hueText&theme=tokyonight&hide_border=true" alt="hueText repository" /></a>
+</p>
+
+> 💻 **525 compile-tested C++ & OOP programs** across 13 chapters — built chapter by chapter for students.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,mysql,postgres,mongodb,git,github,vscode,linux,arduino,raspberrypi,tensorflow,pytorch,sklearn" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Data Science" />
+  <img src="https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge&logo=huggingface&logoColor=white" alt="NLP" />
+  <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Cybersecurity" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mubashir6u&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashir6u&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mubashir6u&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubashir6u&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mubashir6u&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/engr-mubashir-hussain/"><img src="https://img.shields.io/badge/LinkedIn-Mubashir%20Hussain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://pypi.org/user/mubashir6u/"><img src="https://img.shields.io/badge/PyPI-mubashir6u-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" /></a>
+  <a href="https://github.com/mubashir6u"><img src="https://img.shields.io/badge/GitHub-mubashir6u-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center"><i>⭐ Star a repository if it helps you — and feel free to open an issue or contribute!</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:7C3AED&height=110&section=footer&animation=fadeIn" width="100%" alt="Animated wave footer" />
