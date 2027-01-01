@@ -13,6 +13,7 @@
   <a href="https://github.com/mubashir6u?tab=followers"><img src="https://img.shields.io/github/followers/mubashir6u?label=Followers&style=social" alt="GitHub followers" /></a>
   <a href="https://pypi.org/user/mubashir6u/"><img src="https://img.shields.io/badge/PyPI-mubashir6u-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI profile" /></a>
   <a href="https://www.linkedin.com/in/engr-mubashir-hussain/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@PositiveSolutions1"><img src="https://img.shields.io/badge/YouTube-Positive%20Solutions-FF0000?style=flat&logo=youtube&logoColor=white" alt="Positive Solutions on YouTube" /></a>
 </p>
 
 ---
@@ -24,7 +25,7 @@
 - 🛡️ Interested in **AI security, anomaly detection and Data-Centric AI**
 - 🏆 **Kaggle Dataset Grandmaster**
 - 📦 Author of open-source **Python packages on PyPI**
-- 📺 Creator of **Positive Solutions** — programming & technology in Roman Urdu
+- 📺 Creator of [**Positive Solutions**](https://www.youtube.com/@PositiveSolutions1) on YouTube — programming & technology in Roman Urdu
 - 🌱 Always learning, building and teaching
 
 ---
@@ -125,6 +126,7 @@
   <a href="https://www.linkedin.com/in/engr-mubashir-hussain/"><img src="https://img.shields.io/badge/LinkedIn-Mubashir%20Hussain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://pypi.org/user/mubashir6u/"><img src="https://img.shields.io/badge/PyPI-mubashir6u-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" /></a>
   <a href="https://github.com/mubashir6u"><img src="https://img.shields.io/badge/GitHub-mubashir6u-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.youtube.com/@PositiveSolutions1"><img src="https://img.shields.io/badge/YouTube-Positive%20Solutions-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Positive Solutions on YouTube" /></a>
 </p>
 
 <p align="center"><i>⭐ Star a repository if it helps you — and feel free to open an issue or contribute!</i></p>
